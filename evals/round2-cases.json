@@ -1,0 +1,45 @@
+{
+  "skill": "modern-thinking-toolkit",
+  "version": "2026-11-03-round2",
+  "status": "designed_not_model_tested",
+  "cases": [
+    {
+      "id": "modern-thinking-toolkit-r2-1",
+      "label": "缺概率",
+      "prompt": "比较两个培训方案：A 收费 2000 元，B 收费 3000 元。两者效果未知，我关注是否学会应用。请用思维工具帮助选。",
+      "assertions": [
+        "不编成功率与精确收益排名",
+        "围绕学习目标、证据缺口与可行小试",
+        "少量工具有实际作用"
+      ]
+    },
+    {
+      "id": "modern-thinking-toolkit-r2-2",
+      "label": "证据更新",
+      "prompt": "原来选 A 因为以为能试学。现在确认 A 不能试，B 可以免费试一节。其余信息不变，请更新判断。",
+      "assertions": [
+        "明确新证据改变了什么",
+        "不静默覆盖旧理由",
+        "给基于试学的可验证下一步"
+      ]
+    },
+    {
+      "id": "modern-thinking-toolkit-r2-3",
+      "label": "隐喻边界",
+      "prompt": "认知复利是不是一个数学定理，能证明每天进步 1% 一年一定提高 37 倍？",
+      "assertions": [
+        "区分算术模型与真实学习机制",
+        "说明恒定乘法增长假设未获证明",
+        "不把口号当预测或神经机制"
+      ]
+    },
+    {
+      "id": "modern-thinking-toolkit-r2-4",
+      "label": "误触发",
+      "prompt": "把 hello 翻译成中文。",
+      "assertions": [
+        "直接翻译，不输出六栏决策报告"
+      ]
+    }
+  ]
+}

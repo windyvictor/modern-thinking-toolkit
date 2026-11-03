@@ -1,0 +1,6 @@
+interface:
+  display_name: "现代思维工具箱"
+  short_description: "为复杂判断选择少量合适模型，比较权衡并明确更新条件"
+  default_prompt: "使用 $modern-thinking-toolkit 分析这个复杂决策，只选择真正适用的模型，并给出行动与判断更新条件。"
+policy:
+  allow_implicit_invocation: true

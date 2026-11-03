@@ -1,0 +1,14 @@
+{
+  "skill": "modern-thinking-toolkit",
+  "protocol": "每条查询在新会话运行 3 次；记录是否加载本技能及误路由原因。",
+  "queries": [
+    {"query": "我该继续读博还是接受这份工作？请分析可逆性、机会成本和风险。", "should_trigger": true},
+    {"query": "这个组织为什么越强调协作，部门墙反而越严重？", "should_trigger": true},
+    {"query": "用贝叶斯思维更新我对这个项目成功率的判断。", "should_trigger": true},
+    {"query": "两家公司反复降价，怎样从博弈结构理解？", "should_trigger": true},
+    {"query": "我有三个投资方案，请只用真正适用的模型比较。", "should_trigger": true},
+    {"query": "把 18.6 除以 3。", "should_trigger": false},
+    {"query": "翻译这段英文。", "should_trigger": false},
+    {"query": "按我给定的字段整理这张表。", "should_trigger": false}
+  ]
+}
