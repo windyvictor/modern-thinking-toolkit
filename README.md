@@ -1,8 +1,21 @@
 # modern-thinking-toolkit
 
-English | [中文](README.cn.md)
+English | [中文](README.cn.md) · [Research Skillbox](https://github.com/windyvictor/research-skillbox)
 
 A decision and analysis toolkit built from roughly 320 models across probability, game theory, systems thinking, critical thinking, organizational design, learning, and cognitive development.
+
+## Why this skill
+
+A large model library is useful only if it improves the decision. Naming ten frameworks usually hides the real constraint. This skill first identifies what must be decided, what is uncertain, what is reversible, and which evidence could change the answer; it then selects the smallest useful set of models.
+
+### What you get
+
+- A compact decision frame with goals, constraints, alternatives, and unknowns
+- One primary model and only the supporting or opposing models that change the analysis
+- Explicit assumptions, trade-offs, failure modes, and reversible tests
+- A recommended action plus evidence that would trigger an update
+
+**Workflow:** frame the decision → identify the governing force → select a model → test it against alternatives → act and define update conditions.
 
 ## Use it for
 
