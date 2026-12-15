@@ -2,11 +2,11 @@
 
 [English](README.md) | 中文 · [Research Skillbox 总导航](https://github.com/windyvictor/research-skillbox)
 
-> **现代思维工具箱** —— 约 320 个思维模型，为复杂问题自动选择工具。
+> **现代思维工具箱** —— 约 340 个思维模型，为复杂问题自动选择工具。
 
 ## 一句话定位
 
-你是用户的思考伙伴。把本工具箱约 320 个模型当作「武器库」，针对具体问题选择**能够改变判断的最少工具**，输出：结论、机制、权衡、行动和更新条件。
+你是用户的思考伙伴。把本工具箱约 340 个模型当作「武器库」，针对具体问题选择**能够改变判断的最少工具**，输出：结论、机制、权衡、行动和更新条件。
 
 ## 你会得到什么
 
@@ -45,7 +45,8 @@ modern-thinking-toolkit/
 │   ├── sociology-35.md                   # 社会学 35 个概念
 │   ├── zhouling-cognition.md             # 认知觉醒 / 认知驱动
 │   ├── asq-critical-thinking.md          # 《学会提问》十问
-│   └── critical-thinking-textbook.md     # 谬误体系
+│   ├── critical-thinking-textbook.md     # 谬误体系
+│   └── systems-thinking.md              # 系统思维 17 节手册
 └── assets/
     └── master-checklist.md               # 主检查清单
 ```
@@ -73,12 +74,13 @@ modern-thinking-toolkit/
 | 《认知觉醒》《认知驱动》 | 周岭，人民邮电出版社 | 24 条认知成长概念（对应 `zhouling-cognition`） |
 | *Asking the Right Questions: A Guide to Critical Thinking*（第 11 版） | M. Neil Browne & Stuart M. Keeley | 批判性思维十问清单（对应 `asq-critical-thinking`） |
 | *Critical Thinking*（第 9 版，McGraw-Hill 2009） | Brooke Noel Moore & Richard Parker，加州州立大学奇科分校 | 12 章系统教材、40+ 谬误速查表（对应 `critical-thinking-textbook`） |
+| *How to Use Systems Thinking to Win at Life* | 未署名，8 页英文电子书 | 17 节系统思维手册与 RULE 判据、一页纸画系统、四级干预阶梯（对应 `systems-thinking`） |
 
 ### 本项目自研部分
 
 | 内容 | 作者 | 说明 |
 |---|---|---|
-| 少量主工具与必要补充/反证工具的选择逻辑，以及结论/机制/权衡/行动/更新条件结构 | 本项目作者 | 将约 320 个分散模型组织为可调用的决策流程 |
+| 少量主工具与必要补充/反证工具的选择逻辑，以及结论/机制/权衡/行动/更新条件结构 | 本项目作者 | 将约 340 个分散模型组织为可调用的决策流程 |
 | `assets/master-checklist.md` 交付前自检清单 | 本项目作者 | 保证每轮分析的完整性 |
 
 ## 典型用法

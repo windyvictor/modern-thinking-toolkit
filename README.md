@@ -2,7 +2,7 @@
 
 English | [中文](README.cn.md) · [Research Skillbox](https://github.com/windyvictor/research-skillbox)
 
-A decision and analysis toolkit built from roughly 320 models across probability, game theory, systems thinking, critical thinking, organizational design, learning, and cognitive development.
+A decision and analysis toolkit built from roughly 340 models across probability, game theory, systems thinking, critical thinking, organizational design, learning, and cognitive development.
 
 ## Why this skill
 
@@ -36,6 +36,7 @@ It does not activate for simple facts, translation, formatting, or low-judgment 
 - `references/game-theory.md`: strategic interaction
 - `references/asq-critical-thinking.md`: argument questions
 - `references/model-validity-and-updates.md`: model types and evidence updates
+- `references/systems-thinking.md`: event/pattern/structure, stocks and flows, leverage points, intervention ladder
 - `assets/master-checklist.md`: maintenance checklist
 - `evals/`: behavioral cases
 
