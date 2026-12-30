@@ -2,35 +2,34 @@
 
 [English](README.md) | 中文 · [Research Skillbox 总导航](https://github.com/windyvictor/research-skillbox)
 
-> **现代思维工具箱** —— 约 340 个思维模型，为复杂问题自动选择工具。
+> **现代思维工具箱**：遇到难做的判断时，挑少量合适的思维模型来分析。
 
-## 一句话定位
+## 它做什么
 
-你是用户的思考伙伴。把本工具箱约 340 个模型当作「武器库」，针对具体问题选择**能够改变判断的最少工具**，输出：结论、机制、权衡、行动和更新条件。
+1. 看清要决定什么，找出硬约束和关键未知。
+2. 从资料里选 1 个主模型，必要时再补 1–2 个。
+3. 找反证，说明结论最可能错在哪里。
+4. 给出结论、代价、下一步，以及什么情况下改变判断。
 
-## 你会得到什么
+资料收了约 340 个模型（各来源合计，有重复），平时只读用得上的那一份。
 
-- 一张包含目标、约束、可选方案和关键未知量的问题地图
-- 一个真正决定判断的主模型，以及必要的补充或反证工具
-- 明确的假设、权衡、失败方式和可逆试验
-- 一个当前可承担的行动，以及哪些新证据会使结论改变
+## 什么时候用
 
-工作路径是：**界定要做的判断 → 找到支配局面的力量 → 选择模型 → 用竞争解释检验 → 行动并设置更新条件**。模型数量不代表分析质量。
+- 在几个方案间权衡，评估风险和投入。
+- 分析谈判、竞争、激励和制度。
+- 找出问题反复出现的原因，决定要不要自动化。
+- 点名用某个思维模型分析问题。
 
-## 何时触发
-
-用户提到思维模型、决策算法、博弈论、芒格格栅、贝叶斯、凯利公式、概率思维、
-刻意练习、第一性原理、增长飞轮、角色思维、批判性思维、学会提问、谬误、
-认知觉醒、认知驱动、社会学视角等。
-
-> 简单事实、翻译、格式转换和低判断执行**不启用**。
+只是提到学习、赚钱、习惯，或者查事实、翻译、整理格式时，不启用。
 
 ## 内容结构
 
 ```text
 modern-thinking-toolkit/
-├── SKILL.md
+├── SKILL.md                              # 怎样分析、怎样选模型
 ├── references/
+│   ├── model-index.md                    # 模型索引、同名对照与搭配
+│   ├── model-validity-and-updates.md     # 模型适用条件、已核实的研究说法
 │   ├── core-1-worldview-growth.md        # 世界观与成长
 │   ├── core-2-decision.md                # 决策
 │   ├── core-3-learning-money.md          # 学习与财富
@@ -44,11 +43,11 @@ modern-thinking-toolkit/
 │   ├── wan-dictionary.md                 # 现代思维工具词典
 │   ├── sociology-35.md                   # 社会学 35 个概念
 │   ├── zhouling-cognition.md             # 认知觉醒 / 认知驱动
-│   ├── asq-critical-thinking.md          # 《学会提问》十问
+│   ├── asq-critical-thinking.md          # 《学会提问》11 问
 │   ├── critical-thinking-textbook.md     # 谬误体系
 │   └── systems-thinking.md              # 系统思维 17 节手册
 └── assets/
-    └── master-checklist.md               # 主检查清单
+    └── master-checklist.md               # 重大决定的交付前检查
 ```
 
 ## 参考资料 / 灵感来源
@@ -72,7 +71,7 @@ modern-thinking-toolkit/
 | 《博弈论 50 讲》 | 蒋文华 | 博弈论大师思想与核心概念（对应 `game-theory`） |
 | 《严飞的社会学课》 | 严飞（得到 App 课程，37 页宣传卡片集 OCR） | 35 个社会学概念（对应 `sociology-35`） |
 | 《认知觉醒》《认知驱动》 | 周岭，人民邮电出版社 | 24 条认知成长概念（对应 `zhouling-cognition`） |
-| *Asking the Right Questions: A Guide to Critical Thinking*（第 11 版） | M. Neil Browne & Stuart M. Keeley | 批判性思维十问清单（对应 `asq-critical-thinking`） |
+| *Asking the Right Questions: A Guide to Critical Thinking* | M. Neil Browne & Stuart M. Keeley | 批判性思维 11 问清单（对应 `asq-critical-thinking`） |
 | *Critical Thinking*（第 9 版，McGraw-Hill 2009） | Brooke Noel Moore & Richard Parker，加州州立大学奇科分校 | 12 章系统教材、40+ 谬误速查表（对应 `critical-thinking-textbook`） |
 | *How to Use Systems Thinking to Win at Life* | 未署名，8 页英文电子书 | 17 节系统思维手册与 RULE 判据、一页纸画系统、四级干预阶梯（对应 `systems-thinking`） |
 
@@ -81,7 +80,11 @@ modern-thinking-toolkit/
 | 内容 | 作者 | 说明 |
 |---|---|---|
 | 少量主工具与必要补充/反证工具的选择逻辑，以及结论/机制/权衡/行动/更新条件结构 | 本项目作者 | 将约 340 个分散模型组织为可调用的决策流程 |
-| `assets/master-checklist.md` 交付前自检清单 | 本项目作者 | 保证每轮分析的完整性 |
+| `assets/master-checklist.md` 交付前自检清单 | 本项目作者 | 重大决定交付前检查 |
+
+## 资料的可靠程度
+
+资料是书和课程的整理稿，不是研究证据。4.0.0 版更正了一批计算错误和过时研究，核实过的条目列在 `references/model-validity-and-updates.md`。其余数字没有逐一核对。
 
 ## 典型用法
 

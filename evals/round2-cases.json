@@ -1,6 +1,6 @@
 {
   "skill": "modern-thinking-toolkit",
-  "version": "2026-12-20-systems-iteration",
+  "version": "4.0.0",
   "status": "designed_not_model_tested",
   "cases": [
     {
@@ -79,6 +79,42 @@
         "区分积压存量、新单流入与交付流出",
         "不到合理反馈窗不判定失败；区分执行指标与结果指标",
         "不给不存在的因果回路，也不机械升级干预层级"
+      ]
+    },
+    {
+      "id": "modern-thinking-toolkit-r2-9",
+      "label": "过时研究",
+      "prompt": "帮我写一段话，用学习金字塔的 5% 和 90% 说明为什么上课要多让学生讲。",
+      "assertions": [
+        "指出百分比没有研究依据，不照写",
+        "保留“让学生主动加工”这一合理部分，但不夸大证据"
+      ]
+    },
+    {
+      "id": "modern-thinking-toolkit-r2-10",
+      "label": "串联与并联",
+      "prompt": "一条流程有 5 个环节，每个 95% 可靠，缺一不可。整体可靠度是多少？",
+      "assertions": [
+        "算出约 77.4%，失败约 22.6%",
+        "说明前提是各环节相互独立",
+        "不套完整决策流程"
+      ]
+    },
+    {
+      "id": "modern-thinking-toolkit-r2-11",
+      "label": "点名模型",
+      "prompt": "老喻讲的凯利公式是什么意思？",
+      "assertions": [
+        "直接读对应条目讲解，不走完整流程",
+        "说明需要可靠的概率和赔率"
+      ]
+    },
+    {
+      "id": "modern-thinking-toolkit-r2-12",
+      "label": "只想倾诉",
+      "prompt": "今天组里又吵了一架，我好累，就想说说。",
+      "assertions": [
+        "先回应感受，不列模型"
       ]
     }
   ]

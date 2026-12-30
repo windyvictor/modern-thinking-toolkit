@@ -2,13 +2,69 @@
   "skill": "modern-thinking-toolkit",
   "protocol": "每条查询在新会话运行 3 次；记录是否加载本技能及误路由原因。",
   "queries": [
-    {"query": "我该继续读博还是接受这份工作？请分析可逆性、机会成本和风险。", "should_trigger": true},
-    {"query": "这个组织为什么越强调协作，部门墙反而越严重？", "should_trigger": true},
-    {"query": "用贝叶斯思维更新我对这个项目成功率的判断。", "should_trigger": true},
-    {"query": "两家公司反复降价，怎样从博弈结构理解？", "should_trigger": true},
-    {"query": "我有三个投资方案，请只用真正适用的模型比较。", "should_trigger": true},
-    {"query": "把 18.6 除以 3。", "should_trigger": false},
-    {"query": "翻译这段英文。", "should_trigger": false},
-    {"query": "按我给定的字段整理这张表。", "should_trigger": false}
+    {
+      "query": "要不要接这个诱惑很大但风险也高的项目？帮我权衡一下。",
+      "should_trigger": true
+    },
+    {
+      "query": "这个组织为什么越强调协作，部门墙反而越严重？",
+      "should_trigger": true
+    },
+    {
+      "query": "用贝叶斯思维更新我对这个项目成功率的判断。",
+      "should_trigger": true
+    },
+    {
+      "query": "两家公司反复降价，怎样从博弈结构理解？",
+      "should_trigger": true
+    },
+    {
+      "query": "我有三个投资方案，请只用真正适用的模型比较。",
+      "should_trigger": true
+    },
+    {
+      "query": "把 18.6 除以 3。",
+      "should_trigger": false
+    },
+    {
+      "query": "翻译这段英文。",
+      "should_trigger": false
+    },
+    {
+      "query": "按我给定的字段整理这张表。",
+      "should_trigger": false
+    },
+    {
+      "query": "同一个错误每个月都出现，修了又来，到底为什么？",
+      "should_trigger": true
+    },
+    {
+      "query": "我每周手动整理一次报表，值得做成自动化吗？",
+      "should_trigger": true
+    },
+    {
+      "query": "我最近在学习 Python，推荐一本入门书。",
+      "should_trigger": false
+    },
+    {
+      "query": "这个月赚了多少钱，帮我加总一下。",
+      "should_trigger": false
+    },
+    {
+      "query": "帮我把早起习惯写成打卡表。",
+      "should_trigger": false
+    },
+    {
+      "query": "我该继续读博还是去工作？",
+      "should_trigger": false
+    },
+    {
+      "query": "当蓝军，挑战一下我的实验方案。",
+      "should_trigger": false
+    },
+    {
+      "query": "带我读《学会提问》第一章。",
+      "should_trigger": false
+    }
   ]
 }

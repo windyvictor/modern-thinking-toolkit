@@ -1,8 +1,8 @@
 > 来源：Moore & Parker, *Critical Thinking* (9th ed., McGraw-Hill 2009)，12 章系统教材。
-> 用法：需要系统判定论证有效性/可靠性、查谬误、做因果推理时使用；含 40+ 谬误速查表。配套 asq-critical-thinking.md（十问清单）。
-# 《Critical Thinking: A Student's Introduction》批判性思维教科书提炼
+> 用法：需要系统判定论证有效性/可靠性、查谬误、做因果推理时使用；含 40+ 谬误速查表。配套 asq-critical-thinking.md（11 问清单）。
+# Moore & Parker《Critical Thinking》批判性思维教科书提炼
 
-> **书目信息**：Gregory Bassham 猜测有误——本书实为 **Brooke Noel Moore & Richard Parker《Critical Thinking》第 9 版**（McGraw-Hill, 2009，第 12 章与 Nina Rosenstand、Anita Silvers 合著），California State University, Chico。全书 12 章，从论证基础到演绎/归纳逻辑、谬误、修辞、因果与价值推理，是本领域最经典的入门教材之一。
+> **书目信息**：**Brooke Noel Moore & Richard Parker《Critical Thinking》第 9 版**（McGraw-Hill, 2009，第 12 章与 Nina Rosenstand、Anita Silvers 合著），California State University, Chico。全书 12 章，从论证基础到演绎/归纳逻辑、谬误、修辞、因果与价值推理，是本领域最经典的入门教材之一。
 
 ---
 
@@ -172,9 +172,8 @@
 
 ---
 
-## 收录建议（对接思维工具箱）
+## 三个最常用的框架
 
-全书最值得转化为思维模型卡片的三个框架：
 1. **论证二分评估器**（Ch2）：先判定演绎/归纳，再分别走"有效性→可靠性"或"强度"双轨检验——所有论证评估的元框架。
 2. **谬误分类地图**（Ch5-7）：情绪类（Ch6）→攻击类（Ch7）→语言修辞类（Ch5），三大族系覆盖 40+ 谬误，每族有不同识别触发点。
 3. **因果检验三法**（Ch11）：差异法+求同法=对照实验内核，配合"巧合/共同原因/因果倒置/回归效应"四陷阱清单，是日常归因的最强防误工具。

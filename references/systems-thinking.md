@@ -44,7 +44,7 @@
 - **机制**：**部件之间的连接与整体的目的，比部件本身更重要**。所以换掉一个部件通常改变得比预期少：连接与目的不变，新部件很快表现得和旧部件一样，旧结果回来。
 - **RULE**："Before you change one thing in your life, look at everything around it that will stay the same. If all of that stays the same, the old problem will probably come back."（改一件事之前，先看周围哪些保持不变；都不变，旧问题多半会回来。）
 - **怎么用**：换人、换工具、换岗位之前，先列出"这次不改的连接与目的"，判断它们是否足以把新人拉回旧行为。
-- **与既有条目**：`sociology-35.md` §15 斯坦福监狱实验（位置决定行为）是社会学版本；`core-4` 替罪羊与系统同族。
+- **与既有条目**：`sociology-35.md` §15（位置影响行为；斯坦福监狱实验本身证据不可靠）是社会学版本；`core-4` 替罪羊与系统同族。
 
 ## 03 存量与流量（Stocks & Flows）
 

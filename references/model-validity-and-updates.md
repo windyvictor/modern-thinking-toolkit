@@ -23,3 +23,20 @@
 重要决策按需记录：原判断与日期｜关键假设｜新证据及来源｜改变了哪一步｜当前行动。更换目标属于价值变化，更换估计属于证据更新，两者分别说明。复盘比较当时信息与决策过程，不仅看结果好坏。
 
 本文件是对本技能各来源的使用规范，不给原作者新增结论。相关条目按需读取 `page-model-thinking.md`、`core-2-decision.md` 或 `asq-critical-thinking.md`。
+
+## 已核实的研究说法
+
+2026-12-30 核实。下列说法在原书或课程里出现过，引用时以本表为准。没有列入本表的数字，不代表已经核实。
+
+| 原来的说法 | 现在怎样用 | 依据 |
+|---|---|---|
+| 学习金字塔：听讲记住 5%，教别人记住 90% | 百分比没有研究依据，不引用 | [Letrud 与 Hernes，2018](https://www.tandfonline.com/doi/full/10.1080/2331186x.2018.1518638) |
+| 人有本能、情绪、理智三层大脑，依次叠加 | 不符合神经演化研究，只当比喻 | [Cesario 等，2020](https://journals.sagepub.com/doi/10.1177/0963721420917687) |
+| 斯坦福监狱实验证明位置决定善恶 | 实验设计和数据收集有严重问题，不当证据 | [Le Texier，2019](https://psycnet.apa.org/doi/10.1037/amp0000401) |
+| 霍桑实验：受关注就会增产 | 著名的照明数据不支持这种说法，只有较弱迹象 | [Levitt 与 List，2011](https://www.nber.org/papers/w15016) |
+| 意志力会随决策次数耗尽 | 有争议：23 个实验室的重复研究得 d=0.04，区间含零；另一项 12 个实验室的研究得 d=0.10 | [Hagger 等，2016](https://journals.sagepub.com/doi/10.1177/1745691616652873)、[Dang 等，2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8186735/) |
+| 90% 的投资收益来自资产配置 | 约 90% 指单只基金收益随时间的波动；基金之间的差异约 40% | [Ibbotson 与 Kaplan，2000](https://www.tandfonline.com/doi/full/10.2469/faj.v56.n1.2327) |
+| 带着蔑视争吵的婚姻 94% 会离婚 | 94% 是一项研究的预测准确率，不是离婚率 | [Gottman 研究所说明](https://www.gottman.com/about/research/faq/) |
+| 彩票中奖者 75% 破产 | 没找到 75% 的来源；相近的 70% 说法，被指为出处的机构已声明没有研究支持 | [NEFE 声明，2018](https://www.nefe.org/news/2018/01/research-statistic-on-financial-windfalls-and-bankruptcy.aspx) |
+| 学习的最佳错误率是 15.87% | 由特定二分类学习模型推出，用到读书和健身只是类比 | [Wilson 等，2019](https://www.nature.com/articles/s41467-019-12552-4) |
+| 随机转移财富会形成幂律分布 | 总量不变、每次转移固定金额的模型趋向指数分布 | [Drăgulescu 与 Yakovenko，2000](https://arxiv.org/html/cond-mat/0001432) |

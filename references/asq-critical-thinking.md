@@ -1,10 +1,10 @@
-> 来源：Neil Browne & Stuart Keeley, *Asking the Right Questions: A Guide to Critical Thinking*（第11版核心框架）。
+> 来源：Neil Browne & Stuart Keeley, *Asking the Right Questions: A Guide to Critical Thinking*。
 > 用法：评估他人论证、读文章/听报告、做决策前自检时逐问使用；尤其适合'替代原因'与'证据效力'检查。
 # 《学会提问》(Asking the Right Questions) 批判性思维提炼
 
-> Browne & Keeley, *Asking the Right Questions: A Guide to Critical Thinking*, 8th ed.
+> Browne & Keeley, *Asking the Right Questions: A Guide to Critical Thinking*。整理稿原先一处写第 8 版、一处写第 11 版，尚未对照原书确认；引用版次或页码前先查原书。
 > 核心：淘金式思维（panning for gold）——区别于海绵式（sponge）被动吸收，主动与材料互动、边问边评。配套区分**弱势批判性思维**（weak-sense：只用技巧捍卫既有立场）与**强势批判性思维**（strong-sense：对所有主张包括自己的信念一视同仁地检验，源自 Richard Paul）。
-> 书中官方清单共 **11 问**（第 7 问"证据如何"跨两章），习惯上并称"十问"。
+> 本文件共 **11 问**（Q1–Q11，第 7 问"证据如何"跨两章）。
 
 ---
 
